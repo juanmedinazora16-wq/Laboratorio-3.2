@@ -169,8 +169,11 @@ git clone https://github.com/adanbeltran/ecored-oracle.git
 cd ecored-oracle
 code .
 ```
+<img width="903" height="395" alt="image" src="https://github.com/user-attachments/assets/627e91a0-9774-40db-bc88-ea15d720af0f" />
 
 ### Paso 2.2. Identificar los archivos
+<img width="152" height="117" alt="image" src="https://github.com/user-attachments/assets/ed42bd83-9615-4f54-9a7a-4b92a5828d6f" />
+<img width="297" height="167" alt="image" src="https://github.com/user-attachments/assets/a153ea8e-8d1d-433d-9e4c-461c9ae15a3e" />
 
 ```text
 ecored-oracle/
@@ -206,6 +209,7 @@ DB_USER=ECORED
 DB_PASSWORD=REEMPLAZAR
 DB_DSN=REEMPLAZAR_CON_CADENA_TLS
 ```
+<img width="903" height="381" alt="image" src="https://github.com/user-attachments/assets/c8a9be7c-1792-41ed-a28f-e24f8f1bcb63" />
 
 Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa la contraseña del usuario ECORED, no la de ADMIN. No publiques `.env` ni lo muestres en el video.
 
@@ -217,12 +221,14 @@ Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa 
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
+<img width="1082" height="357" alt="image" src="https://github.com/user-attachments/assets/3165ea6c-6bcc-4c32-8cfc-73014c05def2" />
 
 ### Paso 4.2. Ejecutar el backend
 
 ```powershell
 .\.venv\Scripts\python.exe app.py
 ```
+<img width="1101" height="258" alt="image" src="https://github.com/user-attachments/assets/8009c9b1-c02c-4d36-9a67-cddea11d0ff9" />
 
 Abre http://localhost:5000/api/estado. El resultado esperado es:
 
@@ -258,6 +264,7 @@ En Materiales registra:
 | Ubicación | Bodega principal |
 
 Pulsa **Guardar publicación**.
+<img width="1007" height="476" alt="image" src="https://github.com/user-attachments/assets/913e75c2-91bb-4e58-a4fe-94fca313a321" />
 
 ### Paso 4.5. Verificar la información en Oracle
 
